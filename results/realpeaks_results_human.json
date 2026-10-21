@@ -1,0 +1,134 @@
+{
+  "species": "human",
+  "realised_panel": [
+    "EP300",
+    "NANOG",
+    "POU5F1"
+  ],
+  "panel_size": 3,
+  "n_control_tfs": 60,
+  "primary_window_kb": 10,
+  "nc_prespecified": 4,
+  "n_scored_genes": 20110,
+  "warning_panel": "Realised panel has 3 TFs, not 17. N_gene scale differs from the manuscript; the N_c = 4 prediction is not directly comparable.",
+  "n_matched_genes": 17948,
+  "match_rate": 0.8924912978617603,
+  "n_gene_distribution": {
+    "0": 10188,
+    "1": 5501,
+    "2": 1934,
+    "3": 325
+  },
+  "primary": {
+    "rho_identity": 0.00409144637525987,
+    "p_identity": 0.5836261342609869,
+    "rho_fitness": -0.004526727091326128,
+    "p_fitness": 0.5442444165187887,
+    "threshold_identity": {
+      "n_above": 0,
+      "n_below": 17948,
+      "note": "group too small"
+    },
+    "threshold_fitness": {
+      "n_above": 0,
+      "n_below": 17948,
+      "note": "group too small"
+    }
+  },
+  "specificity": {
+    "n_null_panels": 500,
+    "null_rho_identity_mean": -0.0014996372377258065,
+    "null_rho_identity_p95": 0.008749546427537837,
+    "emp_p_identity_rho": 0.19161676646706588,
+    "emp_p_fitness_rho": 0.3712574850299401,
+    "emp_p_identity_cliff": NaN
+  },
+  "exploratory": {
+    "partial_spearman_identity_given_activity": [
+      0.0065379950419354686,
+      0.3811278401037631
+    ],
+    "partial_spearman_fitness_given_activity": [
+      0.0018290571567337209,
+      0.806444533783313
+    ],
+    "spearman_activity_vs_identity": [
+      -0.002122065509364922,
+      0.7762004512733147
+    ],
+    "spearman_activity_vs_fitness": [
+      -0.010362513253269843,
+      0.16507371961013845
+    ],
+    "threshold_sweep": [
+      {
+        "threshold": 0,
+        "n_above": 7760,
+        "cliff_identity": 0.008444453045628686,
+        "cliff_fitness": -0.00567048255679814
+      },
+      {
+        "threshold": 1,
+        "n_above": 2259,
+        "cliff_identity": -0.012320742737084944,
+        "cliff_fitness": -0.004875562233611741
+      },
+      {
+        "threshold": 2,
+        "n_above": 325,
+        "cliff_identity": -0.01802539513485435,
+        "cliff_fitness": 0.04472529343209697
+      }
+    ],
+    "window_sensitivity": [
+      {
+        "window_kb": 2,
+        "rho_identity": -0.002771475186315773,
+        "p_identity": 0.7104365979612399,
+        "rho_fitness": -0.00030613811390700846,
+        "p_fitness": 0.9672875153411409
+      },
+      {
+        "window_kb": 5,
+        "rho_identity": 0.00036549388603981833,
+        "p_identity": 0.9609496903320677,
+        "rho_fitness": -0.0015358538512824811,
+        "p_fitness": 0.8369906091996951
+      },
+      {
+        "window_kb": 10,
+        "rho_identity": 0.00409144637525987,
+        "p_identity": 0.5836261342609869,
+        "rho_fitness": -0.004526727091326128,
+        "p_fitness": 0.5442444165187887
+      },
+      {
+        "window_kb": 25,
+        "rho_identity": 0.009488842176815837,
+        "p_identity": 0.2036711476075074,
+        "rho_fitness": -0.0063122487436686695,
+        "p_fitness": 0.3977745802809902
+      },
+      {
+        "window_kb": 50,
+        "rho_identity": 0.0035537869787898597,
+        "p_identity": 0.6340247199123766,
+        "rho_fitness": -0.00393891672602665,
+        "p_fitness": 0.5977335758709357
+      }
+    ]
+  },
+  "curated_subset_with_computed_N": {
+    "n": 95,
+    "rho_identity": 0.07600590374864861,
+    "p_identity": 0.46412784333179613,
+    "rho_fitness": -0.0002075299487712174,
+    "p_fitness": 0.9984074444307942,
+    "note": "Same genes as the curated panel, but N_gene computed from real peaks."
+  },
+  "handentered_vs_computed": {
+    "n": 95,
+    "spearman_rho": -0.028301801448876576,
+    "p": 0.7854262783998418
+  }
+}

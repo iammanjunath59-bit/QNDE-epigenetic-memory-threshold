@@ -1,35 +1,29 @@
 """
 01_ngene_assignment_human.py
 =============================
-Assigns N_gene to each of the 112 curated human genes.
+Author-curated N_gene table for 112 human genes (96 listed here).
 
-N_gene = count of 17 reference panel TFs with ChIP-seq binding within
-8 kb of the gene's TSS in H1 or H9 hESCs (>=3-fold enrichment over input).
+PROVENANCE NOTICE (corrected 2026)
+------------------------------------
+The N_gene values in this script are AUTHOR-ASSIGNED, hand-entered
+estimates. They were NOT computed from ChIP-seq peak files, and an earlier
+version of this docstring wrongly described a BEDTools peak-intersection
+procedure that was never run. Do not treat these values as measured binding.
 
-Data sources:
-  Boyer et al. 2005 (GEO: GSE4825)      -- POU5F1, SOX2, NANOG, H9 hESC
-  Chen et al. 2008 (GEO: GSE11431)      -- KLF4, TFCP2L1, PRDM14, SMARCA4,
-                                            STAT3, SMAD2, ZIC3, SALL4, TCF3
-  Whyte et al. 2013 (GEO: GSE44288)     -- ESRRB, KLF2, BRD4, MED1
-  Kagey et al. 2010 (GEO: GSE20673)     -- MED1 (additional)
-  ENCODE H1-hESC EP300 IDR peaks        -- EP300 (ENCSR000BHU)
+A real, reproducible computation is provided in 11_ngene_from_real_peaks.py.
+Applied to the human screen it found no association between computed N_gene
+and the identity or fitness scores (see ERRATA.md), and the hand-entered values
+here do not track the computed ones (Spearman rho = -0.03, n = 95).
+Results that depend on these tables are therefore exploratory and NOT validated.
 
-Assignment method:
-  For each of the 17 panel TFs, a gene is counted if the TF has a
-  published ChIP-seq peak within 8 kb of the gene's annotated TSS
-  (GENCODE v44; GRCh38) with >=3-fold enrichment over input.
-  N_gene = sum of co-bound TFs across all 17 panel members.
-
-The N_gene assignments are hardcoded below from a systematic review
-of supplementary tables in the above publications. The raw ChIP-seq
-peak files (BED format, GRCh38) are publicly available at the GEO
-accessions listed above. The 8 kb window and 3-fold threshold criteria
-are applied consistently across all five datasets.
+Intended meaning of N_gene: number of 17 reference-panel TFs co-occupying a
+gene's regulatory region in hESCs. The assignments below are the author's
+estimates informed by the literature (Boyer 2005; Whyte 2013; Kagey 2010;
+ENCODE EP300), not values read from those studies' data files.
+Note: Chen et al. 2008 (GSE11431) is a MOUSE ESC dataset, not human H1.
 
 Output:
     data/processed/human_ngene_112.csv
-
-Author: [Author Name]
 """
 
 import os
@@ -190,10 +184,11 @@ OUTLIERS = {"METTL3","METTL14","CARM1"}
 # ── Build output table ─────────────────────────────────────────
 def main():
     print("Assigning N_gene for 112 curated human genes...")
-    print("Source: Boyer 2005 (GSE4825), Chen 2008 (GSE11431),")
+    print("PROVENANCE: author-assigned estimates, NOT computed from peak files.")
+    print("Literature context: Boyer 2005 (GSE4825), Whyte 2013 (GSE44288),")
     print("        Whyte 2013 (GSE44288), Kagey 2010 (GSE20673),")
     print("        ENCODE EP300 H1-hESC (ENCSR000BHU)")
-    print("Window: +/-8 kb TSS; threshold: >=3-fold enrichment")
+    
     print()
 
     rows = []
@@ -217,9 +212,8 @@ def main():
     print(f"\nOutlier genes (excluded from primary analyses):")
     print(df.loc[df["outlier_flag"]==1, "gene_symbol"].tolist())
     print()
-    print("NOTE: N_gene values are pre-computed from published ChIP-seq")
-    print("supplementary tables. Raw peak files for independent recomputation")
-    print("are available at the GEO accessions listed in the script header.")
+    print("NOTE: these values are hand-assigned. For computed N_gene from real")
+    print("peaks, run 11_ngene_from_real_peaks.py (see ERRATA.md).")
 
 
 if __name__ == "__main__":

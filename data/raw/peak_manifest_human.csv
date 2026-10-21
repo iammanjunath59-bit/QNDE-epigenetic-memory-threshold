@@ -1,0 +1,77 @@
+tf_label,role,experiment,file,output_type,md5,path
+ASH2L,control,ENCSR850KIP,ENCFF693FGQ,IDR thresholded peaks,0298e4291237464e6556e8959808e7ea,C:\Users\iamma\data\raw\encode_peaks_human\ASH2L__ENCSR850KIP__ENCFF693FGQ.bed.gz
+ATF2,control,ENCSR000BQU,ENCFF424AQG,conservative IDR thresholded peaks,c8499c4e9172e0165007043428942b25,C:\Users\iamma\data\raw\encode_peaks_human\ATF2__ENCSR000BQU__ENCFF424AQG.bed.gz
+ATF3,control,ENCSR000BKC,ENCFF487GLV,optimal IDR thresholded peaks,12425177b305e4d7671fca9031627a72,C:\Users\iamma\data\raw\encode_peaks_human\ATF3__ENCSR000BKC__ENCFF487GLV.bed.gz
+BACH1,control,ENCSR000EBQ,ENCFF851YHG,optimal IDR thresholded peaks,c65a25bd893fd3bae4be49add7eb739c,C:\Users\iamma\data\raw\encode_peaks_human\BACH1__ENCSR000EBQ__ENCFF851YHG.bed.gz
+BCL11A,control,ENCSR000BIP,ENCFF847HXU,IDR thresholded peaks,caf70b2564697f300378b90ec7607867,C:\Users\iamma\data\raw\encode_peaks_human\BCL11A__ENCSR000BIP__ENCFF847HXU.bed.gz
+BCL11A,control,ENCSR000BMJ,ENCFF262EKX,IDR thresholded peaks,de8c9ccce37c5196f185be38e3e30911,C:\Users\iamma\data\raw\encode_peaks_human\BCL11A__ENCSR000BMJ__ENCFF262EKX.bed.gz
+BRCA1,control,ENCSR000EBX,ENCFF962YTC,optimal IDR thresholded peaks,e0e2665489187f6c34c4bde2b4a4b997,C:\Users\iamma\data\raw\encode_peaks_human\BRCA1__ENCSR000EBX__ENCFF962YTC.bed.gz
+CBX5,control,ENCSR814KIO,ENCFF136LNB,conservative IDR thresholded peaks,6b02311df7a46a80a8ff11568021df8a,C:\Users\iamma\data\raw\encode_peaks_human\CBX5__ENCSR814KIO__ENCFF136LNB.bed.gz
+CBX8,control,ENCSR771SNW,ENCFF992YKB,conservative IDR thresholded peaks,5a67574b9c7af3b0bf493d7621859888,C:\Users\iamma\data\raw\encode_peaks_human\CBX8__ENCSR771SNW__ENCFF992YKB.bed.gz
+CEBPB,control,ENCSR000EBV,ENCFF539NZX,conservative IDR thresholded peaks,2aab606e11b150d6f31643cdbb0861c5,C:\Users\iamma\data\raw\encode_peaks_human\CEBPB__ENCSR000EBV__ENCFF539NZX.bed.gz
+CHD1,control,ENCSR000AQK,ENCFF549ODQ,optimal IDR thresholded peaks,a79aed59e1975675283345d59a89b250,C:\Users\iamma\data\raw\encode_peaks_human\CHD1__ENCSR000AQK__ENCFF549ODQ.bed.gz
+CHD1,control,ENCSR000EBU,ENCFF806HXY,optimal IDR thresholded peaks,5908ebf5322a0e548020dcde56401f9e,C:\Users\iamma\data\raw\encode_peaks_human\CHD1__ENCSR000EBU__ENCFF806HXY.bed.gz
+CHD2,control,ENCSR000EBT,ENCFF245UXM,optimal IDR thresholded peaks,e94fbfd86b033f49986a2264c18fc411,C:\Users\iamma\data\raw\encode_peaks_human\CHD2__ENCSR000EBT__ENCFF245UXM.bed.gz
+CHD7,control,ENCSR000AVA,ENCFF658SXI,optimal IDR thresholded peaks,1ee91329fad981f8122dadc318d79650,C:\Users\iamma\data\raw\encode_peaks_human\CHD7__ENCSR000AVA__ENCFF658SXI.bed.gz
+CREB1,control,ENCSR000BSN,ENCFF545IZI,conservative IDR thresholded peaks,5c9564b7cf3d8b0005c750cad1f1ed29,C:\Users\iamma\data\raw\encode_peaks_human\CREB1__ENCSR000BSN__ENCFF545IZI.bed.gz
+CTBP2,control,ENCSR000EUO,ENCFF482FLE,optimal IDR thresholded peaks,c194e676642456af60b15be219fee3c9,C:\Users\iamma\data\raw\encode_peaks_human\CTBP2__ENCSR000EUO__ENCFF482FLE.bed.gz
+CTCF,control,ENCSR000DLK,ENCFF412KEU,IDR thresholded peaks,a6f6143c04c10d75862e1e922d87f8d7,C:\Users\iamma\data\raw\encode_peaks_human\CTCF__ENCSR000DLK__ENCFF412KEU.bed.gz
+CTCF,control,ENCSR000BNH,ENCFF821AQO,optimal IDR thresholded peaks,6b8cb10006e54394256ba65597a853c4,C:\Users\iamma\data\raw\encode_peaks_human\CTCF__ENCSR000BNH__ENCFF821AQO.bed.gz
+E2F6,control,ENCSR000BSI,ENCFF109KGK,conservative IDR thresholded peaks,a14e7227bf3f0d6ed40d8bb3c1222ed1,C:\Users\iamma\data\raw\encode_peaks_human\E2F6__ENCSR000BSI__ENCFF109KGK.bed.gz
+EGR1,control,ENCSR000BJA,ENCFF477ANT,optimal IDR thresholded peaks,29679d804ec39d878f61ec037a69b2b7,C:\Users\iamma\data\raw\encode_peaks_human\EGR1__ENCSR000BJA__ENCFF477ANT.bed.gz
+EP300,panel,ENCSR000BKK,ENCFF834UVX,optimal IDR thresholded peaks,ae2651345c0138178945300c6923d004,C:\Users\iamma\data\raw\encode_peaks_human\EP300__ENCSR000BKK__ENCFF834UVX.bed.gz
+EP300,panel,ENCSR000AUQ,ENCFF583FUX,IDR thresholded peaks,287a510b1063ffe945e09b28398cb0b6,C:\Users\iamma\data\raw\encode_peaks_human\EP300__ENCSR000AUQ__ENCFF583FUX.bed.gz
+EZH2,control,ENCSR000ASY,ENCFF833UQN,conservative IDR thresholded peaks,f408125e4ef7740f5f24a59ec194ae8b,C:\Users\iamma\data\raw\encode_peaks_human\EZH2__ENCSR000ASY__ENCFF833UQN.bed.gz
+FOSL1,control,ENCSR000BNS,ENCFF063OKB,optimal IDR thresholded peaks,e8bebbdea3d446deb3f5f0230d2fe018,C:\Users\iamma\data\raw\encode_peaks_human\FOSL1__ENCSR000BNS__ENCFF063OKB.bed.gz
+GABPA,control,ENCSR000BIW,ENCFF225GFQ,optimal IDR thresholded peaks,1b76a66a073593c6aa559fcbadc5560c,C:\Users\iamma\data\raw\encode_peaks_human\GABPA__ENCSR000BIW__ENCFF225GFQ.bed.gz
+GTF2F1,control,ENCSR000EBP,ENCFF493PRB,optimal IDR thresholded peaks,abdfbf0352aa633ace1fd3e2d5383d54,C:\Users\iamma\data\raw\encode_peaks_human\GTF2F1__ENCSR000EBP__ENCFF493PRB.bed.gz
+HDAC2,control,ENCSR000AVB,ENCFF497YNJ,optimal IDR thresholded peaks,c899549e2edc5d667677c100b4908080,C:\Users\iamma\data\raw\encode_peaks_human\HDAC2__ENCSR000AVB__ENCFF497YNJ.bed.gz
+HDAC2,control,ENCSR000BNR,ENCFF009IVJ,optimal IDR thresholded peaks,d5025509d1d369bfdabc0eb2c82f18f2,C:\Users\iamma\data\raw\encode_peaks_human\HDAC2__ENCSR000BNR__ENCFF009IVJ.bed.gz
+HDAC6,control,ENCSR000ATQ,ENCFF802HUU,IDR thresholded peaks,2699038a4b552d45a9d31548e1a3c243,C:\Users\iamma\data\raw\encode_peaks_human\HDAC6__ENCSR000ATQ__ENCFF802HUU.bed.gz
+JUN,control,ENCSR000ECA,ENCFF312GEN,optimal IDR thresholded peaks,5554e274614e0bd6f8829b17f0070219,C:\Users\iamma\data\raw\encode_peaks_human\JUN__ENCSR000ECA__ENCFF312GEN.bed.gz
+JUND,control,ENCSR000BKP,ENCFF646IUA,optimal IDR thresholded peaks,4e5987a810e7796cf5e42c219da30108,C:\Users\iamma\data\raw\encode_peaks_human\JUND__ENCSR000BKP__ENCFF646IUA.bed.gz
+JUND,control,ENCSR000EBZ,ENCFF443HNU,optimal IDR thresholded peaks,b507ee46a549c51ca139b12f285e9515,C:\Users\iamma\data\raw\encode_peaks_human\JUND__ENCSR000EBZ__ENCFF443HNU.bed.gz
+KDM1A,control,ENCSR418RRF,ENCFF562OAN,optimal IDR thresholded peaks,3a4ecb92e0a2dd51a44be48fae9384af,C:\Users\iamma\data\raw\encode_peaks_human\KDM1A__ENCSR418RRF__ENCFF562OAN.bed.gz
+KDM4A,control,ENCSR000AVC,ENCFF021QGZ,IDR thresholded peaks,1f1bfb8de62a6052e7f400606e8eec6d,C:\Users\iamma\data\raw\encode_peaks_human\KDM4A__ENCSR000AVC__ENCFF021QGZ.bed.gz
+KDM5A,control,ENCSR160ZLP,ENCFF342EEV,optimal IDR thresholded peaks,dbde3937e8c8db51e886f1f005db59d6,C:\Users\iamma\data\raw\encode_peaks_human\KDM5A__ENCSR160ZLP__ENCFF342EEV.bed.gz
+MAFK,control,ENCSR000EBS,ENCFF712RIS,optimal IDR thresholded peaks,b0ecbc3c994eb0727a73de2fe070b1f7,C:\Users\iamma\data\raw\encode_peaks_human\MAFK__ENCSR000EBS__ENCFF712RIS.bed.gz
+MAX,control,ENCSR000BSJ,ENCFF790TMY,conservative IDR thresholded peaks,430fadb83583e687e194520c6982e1ec,C:\Users\iamma\data\raw\encode_peaks_human\MAX__ENCSR000BSJ__ENCFF790TMY.bed.gz
+MAX,control,ENCSR000EUP,ENCFF762LKG,optimal IDR thresholded peaks,f43f8ec35061a85fbc5fd880e790ead4,C:\Users\iamma\data\raw\encode_peaks_human\MAX__ENCSR000EUP__ENCFF762LKG.bed.gz
+MXI1,control,ENCSR000EBR,ENCFF327BAM,conservative IDR thresholded peaks,ad77c9f626b04d7018c47b8c22a880cf,C:\Users\iamma\data\raw\encode_peaks_human\MXI1__ENCSR000EBR__ENCFF327BAM.bed.gz
+MYC,control,ENCSR000DLI,ENCFF049SMR,IDR thresholded peaks,2ffaf2f242e9fe88c69f7060e62d583a,C:\Users\iamma\data\raw\encode_peaks_human\MYC__ENCSR000DLI__ENCFF049SMR.bed.gz
+MYC,control,ENCSR000EBY,ENCFF392JJN,optimal IDR thresholded peaks,2eb2174f94c3d036591290de643646ff,C:\Users\iamma\data\raw\encode_peaks_human\MYC__ENCSR000EBY__ENCFF392JJN.bed.gz
+NANOG,panel,ENCSR000BMT,ENCFF794GVQ,optimal IDR thresholded peaks,7d86f995b39984be80c7f701ba3f671e,C:\Users\iamma\data\raw\encode_peaks_human\NANOG__ENCSR000BMT__ENCFF794GVQ.bed.gz
+NRF1,control,ENCSR000ECC,ENCFF407IVS,optimal IDR thresholded peaks,d947727aba48694e2b48c19dae2912f5,C:\Users\iamma\data\raw\encode_peaks_human\NRF1__ENCSR000ECC__ENCFF407IVS.bed.gz
+PHF8,control,ENCSR000ATK,ENCFF651QOL,optimal IDR thresholded peaks,00b5f4f2e35a700ec1521c51a7dcf1eb,C:\Users\iamma\data\raw\encode_peaks_human\PHF8__ENCSR000ATK__ENCFF651QOL.bed.gz
+POLR2A,control,ENCSR000BHN,ENCFF422HDN,optimal IDR thresholded peaks,81e25b8c10a5241e0d03b2c2ffe0fde1,C:\Users\iamma\data\raw\encode_peaks_human\POLR2A__ENCSR000BHN__ENCFF422HDN.bed.gz
+POLR2A,control,ENCSR000DLJ,ENCFF918UHB,IDR thresholded peaks,bf6931da434db4dad62a9339f5ef6e6b,C:\Users\iamma\data\raw\encode_peaks_human\POLR2A__ENCSR000DLJ__ENCFF918UHB.bed.gz
+POLR2AphosphoS5,control,ENCSR000BIC,ENCFF418QVJ,optimal IDR thresholded peaks,e02c29a59b2bea50cecbdaf1d09060a2,C:\Users\iamma\data\raw\encode_peaks_human\POLR2AphosphoS5__ENCSR000BIC__ENCFF418QVJ.bed.gz
+POU5F1,panel,ENCSR000BMU,ENCFF870LRX,conservative IDR thresholded peaks,ea986ef2441585016ea652ee34987c57,C:\Users\iamma\data\raw\encode_peaks_human\POU5F1__ENCSR000BMU__ENCFF870LRX.bed.gz
+RAD21,control,ENCSR000ECE,ENCFF255FRL,optimal IDR thresholded peaks,a6672d55836af7a7a3593d0af32917e0,C:\Users\iamma\data\raw\encode_peaks_human\RAD21__ENCSR000ECE__ENCFF255FRL.bed.gz
+RAD21,control,ENCSR000BLD,ENCFF060IVS,optimal IDR thresholded peaks,a8c72827b71b341202ede8867c201a8b,C:\Users\iamma\data\raw\encode_peaks_human\RAD21__ENCSR000BLD__ENCFF060IVS.bed.gz
+RBBP5,control,ENCSR000AQC,ENCFF607WCG,optimal IDR thresholded peaks,1d5d4fc00b50a874cda80b9556bfb60d,C:\Users\iamma\data\raw\encode_peaks_human\RBBP5__ENCSR000AQC__ENCFF607WCG.bed.gz
+REST,control,ENCSR000BHM,ENCFF403CAJ,optimal IDR thresholded peaks,9f84b13c5eb67b5b9b2abc6d136f1972,C:\Users\iamma\data\raw\encode_peaks_human\REST__ENCSR000BHM__ENCFF403CAJ.bed.gz
+REST,control,ENCSR663WAR,ENCFF779CWH,optimal IDR thresholded peaks,c00d4edc304c9026168b72ef514f3506,C:\Users\iamma\data\raw\encode_peaks_human\REST__ENCSR663WAR__ENCFF779CWH.bed.gz
+RFX5,control,ENCSR000ECF,ENCFF062WBN,optimal IDR thresholded peaks,7417b8d5ef128ebb9612050dcda350e9,C:\Users\iamma\data\raw\encode_peaks_human\RFX5__ENCSR000ECF__ENCFF062WBN.bed.gz
+RNF2,control,ENCSR784VUY,ENCFF283MNG,optimal IDR thresholded peaks,945422171ef459e0fc87ab580a2cfda8,C:\Users\iamma\data\raw\encode_peaks_human\RNF2__ENCSR784VUY__ENCFF283MNG.bed.gz
+RXRA,control,ENCSR000BJW,ENCFF430SIE,optimal IDR thresholded peaks,9f0108ecc1dd2dd7c60219069f22a2a3,C:\Users\iamma\data\raw\encode_peaks_human\RXRA__ENCSR000BJW__ENCFF430SIE.bed.gz
+SAP30,control,ENCSR000ATR,ENCFF193TFR,optimal IDR thresholded peaks,5c428d1abecb23e07637338356033dde,C:\Users\iamma\data\raw\encode_peaks_human\SAP30__ENCSR000ATR__ENCFF193TFR.bed.gz
+SIN3A,control,ENCSR000BIS,ENCFF905VZD,optimal IDR thresholded peaks,9df45f832a076cb13dc3852def56f03c,C:\Users\iamma\data\raw\encode_peaks_human\SIN3A__ENCSR000BIS__ENCFF905VZD.bed.gz
+SIN3A,control,ENCSR000EBO,ENCFF514BGQ,optimal IDR thresholded peaks,90a77b9cab6dd553e270a2b042c486a3,C:\Users\iamma\data\raw\encode_peaks_human\SIN3A__ENCSR000EBO__ENCFF514BGQ.bed.gz
+SIRT6,control,ENCSR000AUS,ENCFF219XEX,IDR thresholded peaks,c7740986fb1594e17c340329ee351f42,C:\Users\iamma\data\raw\encode_peaks_human\SIRT6__ENCSR000AUS__ENCFF219XEX.bed.gz
+SIX5,control,ENCSR000BIQ,ENCFF644BNN,optimal IDR thresholded peaks,ef33160da1dbc7d345f7eb36065717f9,C:\Users\iamma\data\raw\encode_peaks_human\SIX5__ENCSR000BIQ__ENCFF644BNN.bed.gz
+SP1,control,ENCSR000BIR,ENCFF500JFI,optimal IDR thresholded peaks,90cc3b9e4c87a99cafe7098f1a5b1843,C:\Users\iamma\data\raw\encode_peaks_human\SP1__ENCSR000BIR__ENCFF500JFI.bed.gz
+SP2,control,ENCSR000BQG,ENCFF914NEO,conservative IDR thresholded peaks,e77788e01e672af52069ca55efd9699f,C:\Users\iamma\data\raw\encode_peaks_human\SP2__ENCSR000BQG__ENCFF914NEO.bed.gz
+SP4,control,ENCSR000BQV,ENCFF938JES,conservative IDR thresholded peaks,72d6282bd17b96110d66f9942038a46c,C:\Users\iamma\data\raw\encode_peaks_human\SP4__ENCSR000BQV__ENCFF938JES.bed.gz
+SRF,control,ENCSR000BIV,ENCFF345IDL,optimal IDR thresholded peaks,42c991348384d45a505fa2cf2a6e35ff,C:\Users\iamma\data\raw\encode_peaks_human\SRF__ENCSR000BIV__ENCFF345IDL.bed.gz
+SUZ12,control,ENCSR000ATS,ENCFF671SZQ,optimal IDR thresholded peaks,3e356ac4b4d1a22eb6b89d2efe4570d4,C:\Users\iamma\data\raw\encode_peaks_human\SUZ12__ENCSR000ATS__ENCFF671SZQ.bed.gz
+SUZ12,control,ENCSR000EUQ,ENCFF938PCI,optimal IDR thresholded peaks,ad21632c1b801140f11f879c8dd722a4,C:\Users\iamma\data\raw\encode_peaks_human\SUZ12__ENCSR000EUQ__ENCFF938PCI.bed.gz
+TAF1,control,ENCSR000BHO,ENCFF870SFJ,optimal IDR thresholded peaks,37a1e34d55ce2dbc5e698b270c80ac13,C:\Users\iamma\data\raw\encode_peaks_human\TAF1__ENCSR000BHO__ENCFF870SFJ.bed.gz
+TAF7,control,ENCSR000BLU,ENCFF243PSJ,optimal IDR thresholded peaks,7ca8e296ed81a8ede4969ea54007a197,C:\Users\iamma\data\raw\encode_peaks_human\TAF7__ENCSR000BLU__ENCFF243PSJ.bed.gz
+TBP,control,ENCSR000ECB,ENCFF748YXF,optimal IDR thresholded peaks,d91c6161ca0615e10045d7408ea25edb,C:\Users\iamma\data\raw\encode_peaks_human\TBP__ENCSR000ECB__ENCFF748YXF.bed.gz
+TCF12,control,ENCSR000BIT,ENCFF740HPV,optimal IDR thresholded peaks,c24e29c6e2b2b45cbf81d057dd2e7e56,C:\Users\iamma\data\raw\encode_peaks_human\TCF12__ENCSR000BIT__ENCFF740HPV.bed.gz
+TEAD4,control,ENCSR000BRY,ENCFF159KZY,conservative IDR thresholded peaks,a97165e16fe333b8b8bf5de1523a61ff,C:\Users\iamma\data\raw\encode_peaks_human\TEAD4__ENCSR000BRY__ENCFF159KZY.bed.gz
+USF1,control,ENCSR000BIU,ENCFF699HXL,optimal IDR thresholded peaks,e0651aa4696007dd00ff5a3d9c993f46,C:\Users\iamma\data\raw\encode_peaks_human\USF1__ENCSR000BIU__ENCFF699HXL.bed.gz
+USF2,control,ENCSR000ECD,ENCFF710JBU,optimal IDR thresholded peaks,601512de9a77ef0469c0de93165675d7,C:\Users\iamma\data\raw\encode_peaks_human\USF2__ENCSR000ECD__ENCFF710JBU.bed.gz
+YY1,control,ENCSR000BKD,ENCFF509GYP,optimal IDR thresholded peaks,60a16f0e4b44bad618dd6a05511bde2d,C:\Users\iamma\data\raw\encode_peaks_human\YY1__ENCSR000BKD__ENCFF509GYP.bed.gz
+ZNF274,control,ENCSR000EUN,ENCFF943NOT,optimal IDR thresholded peaks,9aeebb6c94faeda4fc0a3408ec829fa1,C:\Users\iamma\data\raw\encode_peaks_human\ZNF274__ENCSR000EUN__ENCFF943NOT.bed.gz

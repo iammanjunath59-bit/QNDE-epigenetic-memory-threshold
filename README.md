@@ -1,5 +1,16 @@
 # Code S1: A Cooperative Binding Stability Boundary for Epigenetic Memory
 
+> **STATUS NOTICE (corrected).** The N_gene tables in `data/processed/` are
+> **author-assigned estimates, not values computed from ChIP-seq peak files**, and
+> earlier versions of this README and of scripts 01/02 wrongly said otherwise.
+> Statistics that depend on those tables (human d = 0.661, mouse d = 1.489, the
+> specificity analysis) are **exploratory and not independently validated**. The
+> empirical human N_c (4.72) is a stored value, not a converged fit to the screen
+> data, so the observed cross-species ratio (1.71) is **not** an empirical result.
+> A computed re-analysis (script 11) found no association between peak-derived
+> N_gene and screen scores. See [ERRATA.md](ERRATA.md).
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
 
@@ -115,7 +126,7 @@ are NOT included; script 03 downloads them automatically from encodeproject.org.
 Run scripts in order from the repository root directory:
 
 ```bash
-# Step 1: Assign N_gene values (uses pre-computed co-occupancy tables)
+# Step 1: Write the hand-assigned N_gene tables (author estimates, not computed)
 python 01_ngene_assignment_human.py
 python 02_ngene_assignment_mouse.py
 
@@ -135,6 +146,11 @@ python 07_gillespie_simulations.py
 python 08_information_theory.py
 python 09_sensitivity_analysis.py
 python 10_cross_species_ratio.py
+
+# Computed N_gene from real peaks (replaces the hand-assigned tables)
+python 11_ngene_from_real_peaks.py selftest
+python 11_ngene_from_real_peaks.py download --species human
+python 11_ngene_from_real_peaks.py analyze  --species human
 ```
 
 All outputs are written to results/. Pre-computed results are already
@@ -160,25 +176,19 @@ Arial is available on your system (standard on Windows and macOS).
 
 ---
 
-## Key results (pre-computed)
+## Key results and their status
 
-The following results are reported in the manuscript and are in results/:
-
-| Result | Value | Script |
+| Result | Value | Status |
 |---|---|---|
-| Human Cohen's d | 0.661 | 04 |
-| Human permutation p | 0.0069 (69/10,000) | 04 |
-| Human Pearson r (identity) | +0.384 | 04 |
-| Human AUC (cross-validation) | 0.729 ± 0.102 | 04 |
-| Mouse Cohen's d | 1.489 | 05 |
-| Mouse permutation p | 0.0001 (1/10,000) | 05 |
-| Cross-species ratio (observed) | 1.71 ± 0.20 | 05, 10 |
-| Cross-species ratio (predicted) | 1.82 (g-independent) | 10 |
-| Agreement | 6.3% | 10 |
-| ENCODE identity r | −0.012 NS | 06 |
-| ENCODE fitness r | −0.007 NS | 06 |
+| Derivation: J_eff = g^2/kappa; N_c = omega*kappa/(2g^2) | analytic | Theory; unchanged |
+| Predicted cross-species ratio kappa_mouse/kappa_human | 1.82 | Prediction (g cancels); untested |
+| Gillespie first-passage times (script 07) | see results/ | Simulation; unchanged |
+| Human threshold effect (script 04) | d = 0.661 | Depends on hand-assigned N_gene; **not validated** |
+| Mouse threshold effect (script 05) | d = 1.489 | Depends on hand-assigned N_gene; **not validated** |
+| Observed cross-species ratio | 1.71 | Uses stored human N_c = 4.72, not a converged fit; **not an empirical result** |
+| ENCODE general-TF control (scripts 03, 06) | r ~ 0 | Earlier runs disagreed; treat as unverified |
+| Peak-derived N_gene vs identity (script 11, human) | rho = +0.004, p = 0.58 | Computed; null. Panel realised: 3 of 17 TFs (EP300, NANOG, POU5F1) |
 
----
 
 ## Random seeds
 
@@ -214,7 +224,7 @@ If you use this code, please cite:
 ```
 M. Manjunath (2026). Nucleosome Deformation Dynamics Determine a
 Quantitative Stability Threshold for Epigenetic Memory.
-DOI: [PAPER DOI]
+Cell Systems. DOI: [PAPER DOI]
 ```
 
 ---
@@ -223,4 +233,5 @@ DOI: [PAPER DOI]
 
 M. Manjunath
 Department of Genetics and Genomics, University of Mysore
-Email: [iammanjunath59@gmail.com]
+Email: [your email here]
+ORCID: [your ORCID here]

@@ -1,0 +1,68 @@
+# ── Large data files ──────────────────────────────────────────
+# ENCODE peak files (~2 GB — downloaded by script 03)
+data/raw/encode_peaks/
+
+# ── Generated figures ─────────────────────────────────────────
+# Regenerate with: python figures/figX_name.py
+figures/*.png
+figures/*.pdf
+
+# ── Python cache ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual environments ───────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── OS generated files ────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Editor and IDE files ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+*~
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Temporary and log files ───────────────────────────────────
+*.tmp
+*.temp
+*.log
+*.bak
+
+# ── Any accidentally downloaded raw peak files ────────────────
+*.narrowPeak
+*.narrowPeak.gz
+*.bed
+*.bed.gz
+*.bam
+*.bam.bai
+*.bigWig
+*.bigBed
+
+# Downloaded by script 11
+data/raw/encode_peaks_*/
+data/raw/annotation/
