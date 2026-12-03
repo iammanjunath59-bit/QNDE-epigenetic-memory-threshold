@@ -66,3 +66,5 @@ desktop.ini
 # Downloaded by script 11
 data/raw/encode_peaks_*/
 data/raw/annotation/
+evolution_model/selftest_tmp/
+evolution_model/data/
