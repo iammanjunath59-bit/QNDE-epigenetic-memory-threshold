@@ -334,8 +334,20 @@ def analyze():
     sets = select_experiments(df, motifs); print(f"{len(sets)} TFs selected")
     chroms = {pk.chrom for _, _, p, _ in sets for pk in read_narrowpeak(p).itertuples()}
     print("reading phyloP (several minutes)..."); phylop = read_wigfix_gz(DATA / "dm6.phyloP27way.wigFix.gz", {c: len(s) for c, s in genome.items()}, needed=chroms)
-    summ, bins = analyze_sets(sets, genome, phylop, bg, rng)
-    summ.to_csv(RES / "constraint_test_summary.csv", index=False); bins.to_csv(RES / "constraint_test_bins.csv", index=False)
+    S, B = [], []
+    for i, one in enumerate(sets, 1):                      # one TF at a time: progress shown, partial results saved
+        t0 = time.time()
+        try:
+            pk = read_narrowpeak(one[2]); on = pk.chrom.isin(genome.keys()).mean()
+            if on < 0.9: print(f"  WARNING {one[0]}: only {on:.0%} of peak chromosomes are in the genome file")
+            s1, b1 = analyze_sets([one], genome, phylop, bg, rng); S.append(s1); B.append(b1)
+            m = s1[s1.kind == "motif"].iloc[0]
+            print(f"[{i}/{len(sets)}] {one[0]}: peaks {len(pk)}, matches {m.get('n_matches')}, P(D>0) {m.get('p_interior_gt_n1')}  ({time.time() - t0:.0f} s)", flush=True)
+        except Exception as e:
+            print(f"[{i}/{len(sets)}] {one[0]}: ERROR {e!r} (skipped)", flush=True)
+        if S: pd.concat(S).to_csv(RES / "constraint_test_summary.csv", index=False)
+        if B: pd.concat(B).to_csv(RES / "constraint_test_bins.csv", index=False)
+    summ, bins = pd.concat(S, ignore_index=True), pd.concat(B, ignore_index=True)
     write_report(summ, bins, RES / "constraint_test_report.md", "Per site conservation versus cluster size (real data)")
 
 # ---------------------------------------------------------------- self test on synthetic data written in the real file formats
