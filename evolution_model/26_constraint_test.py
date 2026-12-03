@@ -145,16 +145,16 @@ def per_match_table(peaks, genome, phylop, lo, thr, half_win=HALF_WIN):
         b0, b1 = pk.summit - BASE_HALF, pk.summit + BASE_HALF + 1
         if s0 < 0 or b0 < 0 or b1 > len(genome[chrom]): continue
         win = genome[chrom][s0:s1]; codes = LUT[np.frombuffer(win.encode(), dtype=np.uint8)]
-        masked = np.array([c.islower() for c in win])
+        wb = np.frombuffer(win.encode(), dtype=np.uint8); masked = wb >= 97          # lower case = soft masked repeat
         hits = [h for h in scan(codes, lo, thr) if not masked[h[0]:h[1]].any()]
         if not hits: continue
-        base_seq = genome[chrom][b0:b1]; base_mask = np.array([c.islower() for c in base_seq])
+        base_mask = np.frombuffer(genome[chrom][b0:b1].encode(), dtype=np.uint8) >= 97
         cons = phylop[chrom][b0:b1].astype(np.float32)
         is_match = np.zeros(b1 - b0, bool)
         for h in hits: is_match[h[0] + (s0 - b0):h[1] + (s0 - b0)] = True
         bl = cons[(~is_match) & (~base_mask)]; bl = bl[~np.isnan(bl)]
         if len(bl) < 50: continue
-        base = float(bl.mean()); gc = sum(c in "GCgc" for c in win) / len(win)
+        base = float(bl.mean()); gc = float(np.isin(wb, (67, 71, 99, 103)).mean())
         for h in hits:
             v = cons[h[0] + (s0 - b0):h[1] + (s0 - b0)]
             if np.isnan(v).mean() > 0.5: continue
@@ -247,8 +247,11 @@ def download():
     t = DATA / "encode_experiments.tsv"
     if not t.exists(): print("Run resolve first."); return
     df = pd.read_csv(t, sep="\t").fillna("")
-    for r in df.itertuples():
-        if r.peak_file and r.href: fetch(ENCODE + r.href, DATA / f"{r.peak_file}.bed.gz")
+    names = {name.lower() for _, name, _ in read_meme(DATA / "jaspar.meme")}
+    sel = df[(df.peak_file != "") & (df.href != "") & (df.target.str.lower().isin(names))]
+    print(f"{len(df)} experiments listed; {len(sel)} have a TF with a JASPAR insect motif of the same name; downloading only those")
+    sel[["experiment", "target", "peak_file", "output_type"]].to_csv(DATA / "selected_for_download.tsv", sep="\t", index=False)
+    for r in sel.itertuples(): fetch(ENCODE + r.href, DATA / f"{r.peak_file}.bed.gz")
 
 def select_experiments(df, motifs):
     """One experiment per TF: the one with most peaks (plan amendment 1). Requires a JASPAR name match."""
