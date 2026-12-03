@@ -314,7 +314,7 @@ def write_report(summ, bins, path, title):
         lines += [f"## Primary ({kind}, simple repeat motifs excluded)", "", f"- TFs tested: {n}; supporting H_coop (P >= {SUPPORT}): {k}",
                   f"- Binomial test against 0.05: p = {binom_sf(k, n, 0.05):.3g}" if n else "- no TFs testable", ""]
     rep = summ[(summ.kind == "motif") & summ.simple_repeat]
-    if len(rep): lines += ["## Simple repeat motifs (reported separately, not in the primary test)", "", rep.to_markdown(index=False) if hasattr(rep, "to_markdown") else rep.to_string(index=False), ""]
+    if len(rep): lines += ["## Simple repeat motifs (reported separately, not in the primary test)", "", rep.to_string(index=False), ""]
     d = summ[(summ.kind == "motif") & (~summ.simple_repeat)]
     if "best_bin_weak" in d:
         order = {b: i for i, b in enumerate(BIN_LABELS)}
@@ -323,6 +323,13 @@ def write_report(summ, bins, path, title):
         lines += ["## Secondary (exploratory): most conserved bin, weak vs strong tertile", "", f"- weak at larger n: {up}; weak at smaller n: {dn}; sign test p = {binom_sf(up, up + dn, 0.5):.3g}" if up + dn else "- not testable", ""]
     lines += ["## Per TF summary", "", summ.to_string(index=False), "", "## Mean excess conservation by bin", "", bins.to_string(index=False)]
     Path(path).write_text("\n".join(lines)); print("\n".join(lines[:20]))
+
+def report():
+    """Rebuild the report from the saved CSV files (no reanalysis)."""
+    summ = pd.read_csv(RES / "constraint_test_summary.csv"); bins = pd.read_csv(RES / "constraint_test_bins.csv")
+    for c in ("simple_repeat", "supports_coop"):
+        if c in summ: summ[c] = summ[c].astype(str).str.strip().eq("True")
+    write_report(summ, bins, RES / "constraint_test_report.md", "Per site conservation versus cluster size (real data)")
 
 def analyze():
     RES.mkdir(exist_ok=True); rng = np.random.default_rng(SEED)
@@ -413,4 +420,4 @@ def selftest():
     print("SELFTEST", "PASSED" if ok else "FAILED")
 
 if __name__ == "__main__":
-    {"selftest": selftest, "resolve": resolve, "download": download, "analyze": analyze}[sys.argv[1]]()
+    {"selftest": selftest, "resolve": resolve, "download": download, "analyze": analyze, "report": report}[sys.argv[1]]()
